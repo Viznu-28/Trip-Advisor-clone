@@ -1,0 +1,3 @@
+"This TripAdvisor-inspired travel platform is a fully hand-coded web project crafted with pure HTML and CSS, offering a clean, intuitive, and responsive design. Built to replicate the core look and feel of TripAdvisor, it showcases destinations, attractions, and user reviews in a visually appealing layout without relying on external frameworks. The design emphasizes smooth navigation, structured content sections, and adaptive styling to ensure a consistent experience across devices. Perfect as a front-end showcase, this clone demonstrates how core web technologies can recreate the essence of a leading travel website while maintaining a lightweight and efficient codebase."
+Live link:
+
